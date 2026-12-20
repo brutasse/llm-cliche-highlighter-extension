@@ -7,6 +7,6 @@
     "e2e": "node e2e-chromium.mjs"
   },
   "devDependencies": {
-    "jsdom": "^30.0.1"
+    "jsdom": "^31.0.0"
   }
 }
